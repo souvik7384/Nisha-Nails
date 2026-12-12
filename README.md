@@ -1,4 +1,4 @@
-# NISHA — 3D Nail Artist Portfolio
+# NISHA — Nail Artist Portfolio
 
 A responsive nail artist portfolio built with HTML5, CSS3, JavaScript and Three.js.
 
